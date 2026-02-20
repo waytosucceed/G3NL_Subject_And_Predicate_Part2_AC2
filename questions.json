@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "What is the complete subject in this sentence?<br>The colourful parrot in the cage squawked loudly.",
+    "options": ["squawked loudly", "The colourful parrot", "The colourful parrot in the cage"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "What is the complete predicate in this sentence?<br>My best friend from school plays soccer every Saturday.",
+    "options": ["plays soccer every Saturday", "from school", "My best friend"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "What is the simple subject in this sentence?<br>The little brown dog barked at the mailman.",
+    "options": ["The little brown dog", "dog", "barked"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "What is the simple predicate in this sentence?<br>We went to the park in the morning.",
+    "options": ["park", "went", "went to the park"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Which sentence has a compound subject?",
+    "options": ["The dog barked loudly.", "She laughed and clapped her hands.", "The dog and the cat ran away."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which part of the sentence is the complete predicate?<br>The hungry cat jumped onto the table.",
+    "options": ["jumped", "The hungry cat", "jumped onto the table"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Identify the complete subject:<br>My brother is playing chess.",
+    "options": ["brother", "brother is", "My brother"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Identify the compound subject in this sentence:<br>Tom, Jerry, and Spike went to the park.",
+    "options": ["Tom and Spike", "Jerry and went", "Tom, Jerry, and Spike"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "What is the complete predicate in this sentence?<br>Our class went on an exciting excursion.",
+    "options": ["went", "went on an exciting excursion", "an exciting excursion"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which sentence has a compound predicate?",
+    "options": ["She danced gracefully.", "She sang and danced at the party.", "The cat and the dog slept."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "The subject of 'Salem played fetch' is:",
+    "options": ["fetch", "played fetch", "Salem"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "In 'Sally quickly _____ her chores', what is missing?",
+    "options": ["Subject", "Predicate", "Noun", "None of the above"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "The _____ gives the action or details about the subject.",
+    "options": ["adverb", "predicate", "pronoun", "noun"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Fill in the blank with the complete predicate:<br>The little boy __________.",
+    "options": ["opened the birthday gift", "opened the", "birthday"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Identify the compound predicate in:<br>The baby crawled and babbled happily.",
+    "options": ["baby and crawled", "babbled and happily", "crawled and babbled"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "What is the complete predicate?<br>The baby giggled at the funny clown.",
+    "options": ["giggled", "The baby", "giggled at the funny clown"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Find the simple subject:<br>All of the students in the class passed the test.",
+    "options": ["All", "All of the students", "students"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Identify the complete predicate:<br>The large grey elephant splashed in the muddy water.",
+    "options": ["splashed in the muddy", "in the muddy", "splashed in the muddy water"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Which sentence does not have a compound predicate?",
+    "options": ["He read a book and took notes.", "The wind howled all night.", "They laughed and cheered."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Identify the simple predicate:<br>The children laughed loudly at the joke.",
+    "options": ["laughed", "laughed loudly", "loudly"],
+    "correct": 0
+  }
+]
